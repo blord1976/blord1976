@@ -2,7 +2,7 @@
 - 👀 I’m interested in Home Automation
 - 🌱 I’m currently learning Home Automation
 - 💞️ I’m looking to collaborate on Home Automation
-- 📫 How to reach me HERE
+- 📫 How to reach me: [GitHub](https://github.com/blord1976)
 - 😄 Pronouns: Me/Myself/I
 - ⚡ Fun fact: I'm into Home Automation
 
